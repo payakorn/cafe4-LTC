@@ -75,6 +75,7 @@ export default function AdminMedicationsPage({ params }: { params: Promise<{ id:
                         <div>
                             <h3>Aspirin 100mg</h3>
                             <p className="text-muted">ทานเวลา: 13:00</p>
+                            <p className="text-sm text-primary mt-sm" style={{ fontWeight: 600 }}>คงเหลือ: 15 เม็ด</p>
                         </div>
                         <button className="btn btn-secondary text-danger">ลบ</button>
                     </div>
@@ -82,6 +83,7 @@ export default function AdminMedicationsPage({ params }: { params: Promise<{ id:
                         <div>
                             <h3>Metformin 500m</h3>
                             <p className="text-muted">ทานเวลา: 08:00, 18:00</p>
+                            <p className="text-sm text-accent mt-sm" style={{ fontWeight: 600 }}>คงเหลือ: 10 เม็ด (ใกล้หมด)</p>
                         </div>
                         <button className="btn btn-secondary text-danger">ลบ</button>
                     </div>

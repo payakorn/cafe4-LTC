@@ -1,0 +1,87 @@
+.admin-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-lg);
+}
+
+.stat-card {
+    padding: var(--spacing-lg);
+    text-align: center;
+}
+
+.stat-val {
+    font-size: var(--font-3xl);
+    font-weight: 700;
+    margin-top: var(--spacing-sm);
+}
+
+.text-accent {
+    color: var(--accent);
+}
+
+.patient-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: var(--spacing-md);
+}
+
+.patient-card {
+    cursor: pointer;
+    transition: all 0.1s ease-in-out;
+    border-left: 4px solid transparent;
+    border-bottom: 3px solid rgba(0, 0, 0, 0.1);
+}
+
+.patient-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+    border-left-width: 6px;
+}
+
+.patient-card:active {
+    transform: translateY(1px);
+    border-bottom-width: 1px;
+    box-shadow: var(--shadow-sm);
+}
+
+.patient-card.status-critical {
+    border-left-color: var(--danger);
+}
+
+.patient-card.status-warning {
+    border-left-color: var(--accent);
+}
+
+.patient-card.status-stable {
+    border-left-color: var(--secondary);
+}
+
+.patient-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.status-indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.bg-critical {
+    background-color: var(--danger);
+}
+
+.bg-warning {
+    background-color: var(--accent);
+}
+
+.bg-stable {
+    background-color: var(--secondary);
+}
+
+@media (max-width: 768px) {
+    .admin-stats-grid {
+        grid-template-columns: 1fr;
+    }
+}

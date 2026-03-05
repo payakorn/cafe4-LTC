@@ -1,0 +1,37 @@
+.video-hero {
+    background-color: var(--primary-light);
+    color: white;
+}
+
+.video-hero h2,
+.video-hero p {
+    color: white;
+}
+
+.video-placeholder {
+    height: 200px;
+    background-color: var(--primary);
+    border-radius: var(--radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.play-btn {
+    font-size: 64px;
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.3));
+}
+
+.exercise-card {
+    text-align: center;
+}
+
+.ex-icon {
+    font-size: 48px;
+    margin-bottom: var(--spacing-sm);
+}
+
+.w-full {
+    width: 100%;
+}

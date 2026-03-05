@@ -1,0 +1,60 @@
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: var(--surface);
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.05);
+    z-index: 50;
+    height: 80px;
+    border-top: 2px solid var(--surface-alt);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    gap: 4px;
+    flex: 1;
+    transition: var(--transition);
+    padding: 8px;
+    border-radius: var(--radius);
+}
+
+.nav-item:hover,
+.nav-item:active {
+    color: var(--primary);
+    background-color: var(--surface-alt);
+}
+
+.nav-icon {
+    font-size: 28px;
+}
+
+.nav-item span {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* For larger screens, maybe move it to top or left, but for elderly mobile is primary and bottom is easier to reach */
+@media (min-width: 768px) {
+    .bottom-nav {
+        top: 0;
+        bottom: auto;
+        height: 90px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+        border-bottom: 2px solid var(--surface-alt);
+        border-top: none;
+    }
+}
